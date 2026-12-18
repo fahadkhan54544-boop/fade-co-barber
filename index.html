@@ -393,6 +393,72 @@
   .footer-brand{font-size:1.1rem;font-weight:700;text-transform:uppercase;color:var(--text)}
   .footer-brand .gold{color:var(--accent)}
 </style>
+<style id="phone-preview-fix">
+/* Phone preview: full pictures, side padding, no overlap or overflow. Desktop unchanged. */
+@media (max-width:767px){
+html,body{overflow-x:hidden!important;max-width:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{padding-bottom:112px}
+.wrap{width:100%;padding-left:20px!important;padding-right:20px!important}
+img,canvas,video,svg{max-width:100%}
+img{object-fit:contain!important}
+.header-in{gap:.65rem}
+.brand{min-width:0}
+.brand-name{font-size:1.15rem;white-space:nowrap}
+.header-actions{flex:none}
+.header-actions .btn{padding:.55rem .8rem;white-space:nowrap}
+.hero{display:flex;flex-direction:column;padding-top:1.25rem;padding-bottom:2.5rem;overflow:hidden}
+.hero-bg{position:relative!important;inset:auto!important;width:calc(100% - 40px);height:auto!important;max-height:none;margin:0 auto 1.25rem;object-fit:contain!important;opacity:1!important;border-radius:18px;border:1px solid var(--border)}
+.hero-shade{display:none!important}
+.hero-grid{grid-template-columns:minmax(0,1fr)!important;gap:1.5rem;min-width:0}
+.hero-grid>*{min-width:0}
+h1{font-size:clamp(2.35rem,11.5vw,3.2rem)!important;line-height:1.02;overflow-wrap:break-word}
+.hero-lede{font-size:1.02rem;max-width:100%}
+.eyebrow{flex-wrap:wrap;line-height:1.5}
+.hero-ctas{display:flex;flex-direction:column;gap:.75rem;width:100%}
+.hero-ctas .btn{width:100%;justify-content:center;text-align:center;white-space:normal}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;width:100%}
+.hero-stat{min-width:0}
+.hero-stat dd{font-size:1.45rem}
+.hero-stat dt{font-size:.68rem;line-height:1.35}
+.hero-3d{width:100%;max-width:340px;margin-inline:auto}
+#barber3d{width:100%!important;height:auto!important;aspect-ratio:1}
+section{padding-top:2.75rem;padding-bottom:2.75rem}
+.section-title{font-size:clamp(1.85rem,8.5vw,2.4rem)!important;line-height:1.08;overflow-wrap:break-word}
+.board-head{gap:.75rem;flex-wrap:wrap}
+.board,.join-card,.visit-card,.rev-card,.svc-card{min-width:0;max-width:100%}
+.board{padding:1.15rem}
+.board-grid{gap:.55rem}
+.board-cell{min-width:0;padding:.8rem .35rem}
+.board-num{font-size:2.9rem}
+.board-label{font-size:.68rem;line-height:1.35;overflow-wrap:anywhere}
+.qrow{gap:.65rem;padding:.8rem .75rem}
+.qrow .grow{min-width:0}
+.qrow .eta{text-align:right}
+.svc-grid,.rev-grid,.visit-grid,.gallery{grid-template-columns:minmax(0,1fr)!important}
+.svc-card img,.gallery img,.join-img{width:100%;height:auto!important;max-height:none;object-fit:contain!important;background:#0d0a07}
+.gallery{gap:1rem}
+.join-grid{grid-template-columns:minmax(0,1fr)!important;gap:1.25rem}
+.join-grid>*{min-width:0}
+.field input,.field select,.field textarea{width:100%;max-width:100%;font-size:16px}
+.chip-row{gap:.5rem}
+.chip{max-width:100%;white-space:normal;text-align:center}
+.btn{max-width:100%}
+.join-card .btn{width:100%;justify-content:center;white-space:normal;text-align:center}
+.visit-row{gap:.7rem}
+.visit-row>*{min-width:0;overflow-wrap:anywhere}
+#velora-demo-label{left:12px!important;right:12px!important;bottom:12px!important;max-width:calc(100vw - 24px)!important;white-space:normal!important;text-align:center;line-height:1.35}
+.toast{left:16px;right:16px;max-width:calc(100vw - 32px);white-space:normal;text-align:center}
+}
+@media (max-width:380px){
+.wrap{padding-left:16px!important;padding-right:16px!important}
+.hero-bg{width:calc(100% - 32px)}
+.brand-name{font-size:1.02rem}
+.header-actions .btn{padding:.5rem .65rem;font-size:.82rem}
+.hero-stat dd{font-size:1.25rem}
+.board-num{font-size:2.45rem}
+}
+</style>
 </head>
 <body>
 <a id="velora-demo-label" href="https://velorawebstores.com/" target="_blank" rel="noopener" aria-label="Velora demo preview - visit Velora Web Store" style="position:fixed;left:12px;bottom:12px;z-index:99999;background:#1c1917;color:#fff;padding:8px 12px;border-radius:999px;font:600 12px/1.3 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 18px rgba(0,0,0,.28);max-width:min(92vw,430px)">Velora demo preview - Get a website like this at <u>velorawebstores.com</u></a>
