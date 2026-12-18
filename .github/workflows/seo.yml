@@ -26,6 +26,8 @@ jobs:
           s = re.sub(r'<!-- velora-seo:start -->.*?<!-- velora-seo:end -->', '', s, flags=re.S | re.I)
           s = re.sub(r'<a id=["\']velora-demo-label["\'].*?</a>', '', s, flags=re.S | re.I)
           s = re.sub(r'<title[^>]*>.*?</title>', '', s, flags=re.S | re.I)
+          s = s.replace('Fade & Co. Barber Salon \u2014 Live Queue', TITLE)
+          s = re.sub(r'document\.title\s*=\s*[^;\n]+', 'document.title = ' + json.dumps(TITLE), s)
           def drop_meta(m):
               t = m.group(0).lower()
               return '' if re.search(r'(name|property)\s*=\s*["\'](description|keywords|robots|author|og:|twitter:)', t) else m.group(0)
